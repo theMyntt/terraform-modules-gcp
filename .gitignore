@@ -1,0 +1,30 @@
+# Diretório de plugins, providers e caches
+.terraform/
+.terraform.lock.hcl
+
+# Arquivos de estado (NUNCA subir para repositório)
+terraform.tfstate
+terraform.tfstate.*
+*.tfstate.backup
+
+# Planos de execução
+terraform.tfplan
+*.tfplan
+
+# Arquivos de variáveis sensíveis
+*.tfvars
+*.tfvars.json
+!example.tfvars     # Permite manter arquivos de exemplo
+
+# Logs
+*.log
+
+# Arquivos do CloudShell (caso esteja usando)
+.editorconfig
+.DS_Store
+
+# Arquivos temporários
+*~
+*.swp
+*.bak
+*.tmp
